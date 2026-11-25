@@ -10,7 +10,10 @@ author:
   - dennyglee
   - vinijaiswal
 publishedAt: 2022-05-05
+updatedAt: 2026-11-25
 ---
+
+> Update (November 25, 2026): The S3 section below describes the DynamoDB implementation introduced in Delta Lake 1.2. Delta Lake Spark 4.5 supports [S3 conditional writes](https://docs.delta.io/delta-storage/#native-s3-setup) on compatible Hadoop S3A runtimes. Existing DynamoDB configurations remain in effect. Follow the [migration guide](https://docs.delta.io/porting/#migrate-s3-writes-from-dynamodb-to-native-conditional-writes) before switching.
 
 The continued innovations within [Delta Lake](https://github.com/delta-io/delta) has been a direct result of the collective effort by the entire open-source community. Recent highlights from this release include, but not limited to, the S3 multi-cluster writes contributed by [Mariusz Kryński](https://github.com/mrk-its) from [SambaTV](https://www.samba.tv/), [Fabian Paul](https://www.linkedin.com/in/fabian-paul/) from [Ververica](https://www.ververica.com/) helping the design of the [Flink/Delta Lake Connector](https://github.com/delta-io/delta/tree/master/connectors/flink), and the contributions to the RESTORE capabilities by [Maksym Dovhal](https://github.com/Maks-D). Building on the notable improvements in [Delta Lake 1.1.0](https://github.com/delta-io/delta/releases/tag/v1.1.0) driven by our amazing community, we are pleased to announce the release of Delta Lake 1.2 ([1.2.0](https://github.com/delta-io/delta/releases/tag/v1.2.0), [1.2.1](https://github.com/delta-io/delta/releases/tag/v1.2.1)) on [Apache Spark™ 3.2](https://spark.apache.org/releases/spark-release-3-2-0.html).
 
