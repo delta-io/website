@@ -80,6 +80,16 @@
     "thumbnail": "./images/ms-fabric.png"
   },
   {
+    "id": "monoscope",
+    "name": "Monoscope",
+    "description": "Open-source observability platform that stores logs, traces, metrics and API payloads as Delta Lake tables in your own S3-compatible bucket, queryable with SQL, DuckDB or any Delta reader.",
+    "url": "https://monoscopehq.com",
+    "docs": "https://monoscopehq.com/docs/",
+    "source_code": "https://github.com/monoscope-tech/monoscope",
+    "tags": ["observability", "OpenTelemetry", "S3", "delta-rs"],
+    "thumbnail": "./images/monoscope.png"
+  },
+  {
     "id": "power-bi",
     "name": "Power BI",
     "description": "This connector allows Power BI to read from Delta Lake.",
